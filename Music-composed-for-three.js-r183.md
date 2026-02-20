@@ -33,8 +33,88 @@ OS might become unresponsive for some moments. I keep an eye on memory and CPU u
 <img width="964" height="205" alt="SCR-20260219-tpww" src="https://github.com/user-attachments/assets/ea0ada9a-aff7-40e8-8582-d71d1b4b812b" />
 <img width="998" height="145" alt="SCR-20260219-tpxt" src="https://github.com/user-attachments/assets/045fd4c6-d8e6-401d-9c11-b39b4b2f6dfb" />
 
-It doesn't take too long tho, the resulting music is generated in about a minute!
+It doesn't take too long tho, the resulting music is generated in about a minute...
 
-[three.js r183](https://github.com/user-attachments/files/25435378/three.js.r183.-.take.3.mp3)
+Enjoy! [three.js r183](https://github.com/user-attachments/files/25435378/three.js.r183.-.take.3.mp3)
 
  
+<img width="1121" height="317" alt="SCR-20260219-tstg" src="https://github.com/user-attachments/assets/191ffc2c-45d6-42a8-9e7c-5fcdc65ee913" />
+
+<img width="362" height="1183" alt="SCR-20260219-tsry" src="https://github.com/user-attachments/assets/b08b7b5a-52ab-4cf5-b420-f924f81a72fb" />
+
+Appendix: here's the lyrics generated
+
+> Style: Experimental/IDM electronic — glitchy, abstract, cerebral, with strong retro-synth and demoscene/chiptune undercurrents.
+
+> [Intro]
+> (Synthetic, pulsing sounds)
+> In the depths of code, where shadows play
+> A new version emerges, to light the way
+> Three.js r183, a milestone achieved
+> A step forward for 3D, our dreams conceived
+
+> [Verse 1]
+> (Glitchy, distorted synths)
+> Deprecated code, removed with care
+> ESLint-plugin-import, no longer there
+> Bump lodash, a new version in sight
+> Global updates, day and night
+> Animation, a world to explore
+> BezierInterpolant, the path we adore
+> Fixed typos, a minor repair
+> AnimationAction, a step to share
+
+> [Chorus]
+> (Soaring, atmospheric pads)
+> Three.js r183, a release so fine
+> A new era dawns, for 3D design
+> Glitchy, abstract, cerebral beats
+> R183, the future meets
+
+> [Verse 2]
+> (Futuristic, ambient textures)
+> AnimationMixer, DEVTOOLS in sight
+> BatchedMesh, nextIndexStart, shining bright
+> Enable per-instance opacity, a new way to see
+> Add support for wireframe materials, a step to be free
+> BindGroup, cache, and render too
+> Camera, Clock, and Core, all updated anew
+> GLSLNodeBuilder, Fix CubeDepthTexture, a minor fix
+> Matrix4, Cache determinant result, a clever mix
+
+> [Chorus]
+> (Soaring, atmospheric pads)
+> Three.js r183, a release so fine
+> A new era dawns, for 3D design
+> Glitchy, abstract, cerebral beats
+> R183, the future meets
+
+> [Bridge]
+> (Distorted, industrial sounds)
+> NodeBuilder, NodeMaterial, and more
+> Cache camera* uniform nodes, a secret score
+> UniformGroups, Partially updates, a subtle change
+> ViewportDepthNode, Support reversed depth in range
+
+> [Verse 3]
+> (Futuristic, ambient textures)
+> WebGLRenderer, fixes for reversed depth buffer
+> WebGPURenderer, GodraysNode, a new feature to deliver
+> Examples, updated and refined, a showcase so bright
+> JoltPhysics, Puppeteer, and Utils, all in sight
+> ESLint, migrate to flat config, a step to be wise
+> Changelog generator, a tool to realize
+
+> [Chorus]
+> (Soaring, atmospheric pads)
+> Three.js r183, a release so fine
+> A new era dawns, for 3D design
+> Glitchy, abstract, cerebral beats
+> R183, the future meets
+
+> [Outro]
+> (Synthetic, pulsing sounds)
+> In the depths of code, where shadows play
+> Three.js r183, a milestone achieved today
+> A step forward for 3D, our dreams conceived
+> The future is bright, with Three.js, we proceed.

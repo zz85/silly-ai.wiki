@@ -42,6 +42,26 @@ It doesn't take too long tho, the resulting music is generated in about a minute
 
 <img width="362" height="1183" alt="SCR-20260219-tsry" src="https://github.com/user-attachments/assets/b08b7b5a-52ab-4cf5-b420-f924f81a72fb" />
 
+Step 6: Post-process video
+
+I tried uploading the mp3 to X.com but it seems like they don't support audio only attachments, so I thought I could download the the original stretch it to fill the 4 minutes audio.
+
+https://github.com/user-attachments/assets/e9b5ed14-fefe-4347-a3af-2fb7a87d2ab5
+
+Then I used `rife-ncnn-vulkan` a RIFE (Real-Time Intermediate Flow Estimation) Deep-learning model implementation for the MAC for smooth interpolation.
+
+
+https://github.com/user-attachments/assets/a684e32d-7195-4b05-8f5e-0e982af6b57d
+
+then processed with motion blur in ffmpeg.
+
+
+https://github.com/user-attachments/assets/5f4fd67d-293b-46ab-a9b3-9161defd4d69
+
+
+
+
+
 Appendix: here's the lyrics generated
 
 > Style: Experimental/IDM electronic — glitchy, abstract, cerebral, with strong retro-synth and demoscene/chiptune undercurrents.

@@ -35,7 +35,7 @@ OS might become unresponsive for some moments. I keep an eye on memory and CPU u
 
 It doesn't take too long tho, the resulting music is generated in about a minute...
 
-Enjoy! [three.js r183](https://github.com/user-attachments/files/25435378/three.js.r183.-.take.3.mp3)
+## Enjoy! Here's the [three.js r183 Music](https://github.com/user-attachments/files/25435378/three.js.r183.-.take.3.mp3)
 
  
 <img width="1121" height="317" alt="SCR-20260219-tstg" src="https://github.com/user-attachments/assets/191ffc2c-45d6-42a8-9e7c-5fcdc65ee913" />
